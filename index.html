@@ -314,7 +314,7 @@ footer nav a{color:var(--muted)}
       <a href="https://github.com/blockblanc/pawpaw-wallet">GitHub</a>
       <a href="https://blockblanc.github.io/pawpaw-wallet/prototype/">Demo</a>
     </nav>
-    <p class="credit">Woof: a real recording by Designermadsen on <a href="https://commons.wikimedia.org/wiki/File:Madsen-audio-01.flac">Wikimedia Commons</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; our shortened, softer copy uses the same licence).</p>
+    <p class="credit">Real recordings from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg">meow</a> by Tobias Puderer (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Madsen-audio-01.flac">woof</a> by Designermadsen (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Our shortened, softer copies use the same licences.</p>
   </div>
 </footer>
 
@@ -378,7 +378,7 @@ footer nav a{color:var(--muted)}
   const play = () => { if (!still.matches) vid.play().catch(() => {}); };
   play();
 
-  const clips = { dog: 'sounds/woof.mp3' };
+  const clips = { cat: 'sounds/meow.mp3', dog: 'sounds/woof.mp3' };
   const pitch = { cat: [.95, .1], dog: [1, .08] };
   const raw = {}, bufs = {};
   for (const k in clips) raw[k] = fetch(clips[k]).then(r => r.arrayBuffer()).catch(() => null);
